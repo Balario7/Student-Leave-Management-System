@@ -8,6 +8,7 @@
     "dev:client": "vite --config client/vite.config.js",
     "dev:server": "cd server && npm run dev",
     "build": "vite build --config client/vite.config.js",
+    "start": "node server/server.js",
     "lint": "eslint .",
     "preview": "vite preview --config client/vite.config.js",
     "test": "cd server && npm test"

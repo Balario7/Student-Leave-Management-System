@@ -1,5 +1,6 @@
 const express = require('express');
 const cors = require('cors');
+const path = require('path');
 const app = express();
 const { CLIENT_ORIGIN } = require('./config/env');
 
@@ -9,6 +10,9 @@ app.use(
     origin: CLIENT_ORIGIN,
   }),
 );
+
+// Serve static files from the built client
+app.use(express.static(path.join(__dirname, '../../dist')));
 
 app.get('/api/health', (_req, res) => {
   res.json({
@@ -26,6 +30,11 @@ app.use('/api/auth', require('./modules/auth/auth.routes'));
 
 app.get('/.well-known/appspecific/com.chrome.devtools.json', (_req, res) => {
   res.json({});
+});
+
+// SPA catch-all route
+app.get('*', (_req, res) => {
+  res.sendFile(path.join(__dirname, '../../dist/index.html'));
 });
 
 app.use((_req, res) => {
