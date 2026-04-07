@@ -1,0 +1,616 @@
+[
+  {
+    "id": "gn1oi02oo",
+    "studentId": "1",
+    "reason": "Sick",
+    "letter": "Dear Sir/Madam,\n\nI am writing to request leave from undefined to undefined due to Sick.\n\nSincerely,\nundefined",
+    "status": "pending"
+  },
+  {
+    "id": "vdfbjw1pq",
+    "studentId": "1",
+    "reason": "Sick",
+    "letter": "Dear Sir/Madam,\n\nI am writing to request leave from undefined to undefined due to Sick.\n\nSincerely,\nundefined",
+    "status": "pending"
+  },
+  {
+    "id": "jyl6q27l5",
+    "studentId": "1",
+    "reason": "Sick",
+    "letter": "Dear Sir/Madam,\n\nI am writing to request leave from undefined to undefined due to Sick.\n\nSincerely,\nundefined",
+    "status": "pending"
+  },
+  {
+    "id": "hg6z86uuo",
+    "studentId": "local-student",
+    "reason": "medical leave",
+    "fromDate": "2026-04-10",
+    "toDate": "2026-04-12",
+    "numberOfDays": 3,
+    "finalDrafts": {
+      "Principal": {
+        "subject": "Leave request",
+        "body": "Final edited principal draft."
+      }
+    },
+    "generatedDrafts": {
+      "Principal": {
+        "subject": "Leave request",
+        "body": "Generated principal draft."
+      }
+    },
+    "letter": "Dear Sir/Madam,\n\nI am writing to request leave from undefined to undefined due to medical leave.\n\nSincerely,\nundefined",
+    "status": "pending",
+    "submittedAt": "2026-04-06T09:12:37.505Z"
+  },
+  {
+    "id": "2a687fx6b",
+    "studentId": "1",
+    "reason": "Sick",
+    "letter": "Dear Sir/Madam,\n\nI am writing to request leave from undefined to undefined due to Sick.\n\nSincerely,\nundefined",
+    "finalDrafts": {},
+    "generatedDrafts": {},
+    "status": "pending",
+    "submittedAt": "2026-04-06T09:12:37.574Z"
+  },
+  {
+    "id": "o4za13s3c",
+    "studentId": "local-student",
+    "reason": "medical leave",
+    "fromDate": "2026-04-10",
+    "toDate": "2026-04-12",
+    "numberOfDays": 3,
+    "finalDrafts": {
+      "Principal": {
+        "subject": "Leave request",
+        "body": "Final edited principal draft."
+      }
+    },
+    "generatedDrafts": {
+      "Principal": {
+        "subject": "Leave request",
+        "body": "Generated principal draft."
+      }
+    },
+    "letter": "Dear Sir/Madam,\n\nI am writing to request leave from undefined to undefined due to medical leave.\n\nSincerely,\nundefined",
+    "status": "pending",
+    "submittedAt": "2026-04-06T09:20:40.620Z"
+  },
+  {
+    "id": "zv3cstaop",
+    "studentId": "1",
+    "reason": "Sick",
+    "letter": "Dear Sir/Madam,\n\nI am writing to request leave from undefined to undefined due to Sick.\n\nSincerely,\nundefined",
+    "finalDrafts": {},
+    "generatedDrafts": {},
+    "status": "pending",
+    "submittedAt": "2026-04-06T09:20:40.688Z"
+  },
+  {
+    "id": "9yvjgu9b8",
+    "studentId": "local-student",
+    "reason": "medical leave",
+    "fromDate": "2026-04-10",
+    "toDate": "2026-04-12",
+    "numberOfDays": 3,
+    "finalDrafts": {
+      "Principal": {
+        "subject": "Leave request",
+        "body": "Final edited principal draft."
+      }
+    },
+    "generatedDrafts": {
+      "Principal": {
+        "subject": "Leave request",
+        "body": "Generated principal draft."
+      }
+    },
+    "letter": "Dear Sir/Madam,\n\nI am writing to request leave from undefined to undefined due to medical leave.\n\nSincerely,\nundefined",
+    "status": "pending",
+    "submittedAt": "2026-04-06T09:25:37.133Z"
+  },
+  {
+    "id": "ubc2qbmkk",
+    "studentId": "1",
+    "reason": "Sick",
+    "letter": "Dear Sir/Madam,\n\nI am writing to request leave from undefined to undefined due to Sick.\n\nSincerely,\nundefined",
+    "finalDrafts": {},
+    "generatedDrafts": {},
+    "status": "pending",
+    "submittedAt": "2026-04-06T09:25:37.255Z"
+  },
+  {
+    "id": "l3r2vw29a",
+    "studentId": "local-student",
+    "reason": "medical leave",
+    "fromDate": "2026-04-10",
+    "toDate": "2026-04-12",
+    "numberOfDays": 3,
+    "finalDrafts": {
+      "Principal": {
+        "subject": "Leave request",
+        "body": "Final edited principal draft."
+      }
+    },
+    "generatedDrafts": {
+      "Principal": {
+        "subject": "Leave request",
+        "body": "Generated principal draft."
+      }
+    },
+    "letter": "Dear Sir/Madam,\n\nI am writing to request leave from undefined to undefined due to medical leave.\n\nSincerely,\nundefined",
+    "status": "pending",
+    "submittedAt": "2026-04-06T09:26:05.227Z"
+  },
+  {
+    "id": "8yziidy7b",
+    "studentId": "1",
+    "reason": "Sick",
+    "letter": "Dear Sir/Madam,\n\nI am writing to request leave from undefined to undefined due to Sick.\n\nSincerely,\nundefined",
+    "finalDrafts": {},
+    "generatedDrafts": {},
+    "status": "pending",
+    "submittedAt": "2026-04-06T09:26:05.405Z"
+  },
+  {
+    "id": "4u2c8eyzj",
+    "studentId": "5125",
+    "studentName": "Harish",
+    "studentEmail": "harish0421mw@gmail.com",
+    "department": "Computer Science",
+    "semester": "Current Semester",
+    "reason": "Family Event",
+    "supportingDetails": "Brother Marriage",
+    "contactWhileAway": "978456892",
+    "fromDate": "2026-04-06",
+    "toDate": "2026-04-09",
+    "startDate": "2026-04-06T09:38:52.302Z",
+    "endDate": "2026-04-08T18:30:00.000Z",
+    "numberOfDays": 4,
+    "days": 4,
+    "finalDrafts": {
+      "Principal": {
+        "subject": "Leave application for 2026-04-06 to 2026-04-09",
+        "body": "Respected Sir/Madam,\n\nHarish from Computer Science, semester Current Semester respectfully request leave from 2026-04-06 to 2026-04-09 for 4 day(s) due to Family Event.  Brother Marriage I request your understanding and approval.\n\nI understand the importance of academic continuity and I will take full responsibility for the missed FSD, ML, and DS classes. The student will follow the revised study plan and make up missed FSD, ML, and DS classes on the next available active study days. I will remain reachable at 978456892 if any clarification is required during my absence.\n\nI kindly request you to consider my application and grant me leave for the above period.\n\nThank you for your time and consideration.\n\nYours sincerely,\nHarish"
+      },
+      "HOD": {
+        "subject": "Leave application for 2026-04-06 to 2026-04-09",
+        "body": "Respected HOD,\n\nHarish from Computer Science, semester Current Semester respectfully request leave from 2026-04-06 to 2026-04-09 for 4 day(s) due to Family Event.  Brother Marriage I request your understanding and approval.\n\nI understand the importance of academic continuity and I will take full responsibility for the missed FSD, ML, and DS classes. The student will follow the revised study plan and make up missed FSD, ML, and DS classes on the next available active study days. I will remain reachable at 978456892 if any clarification is required during my absence.\n\nI assure you that I will review the missed topics promptly and continue with the revised academic plan without delay.\n\nThank you for your time and consideration.\n\nYours sincerely,\nHarish"
+      },
+      "Teacher": {
+        "subject": "Request for leave approval from 2026-04-06 to 2026-04-09",
+        "body": "Respected Teacher,\n\nHarish from Computer Science, semester Current Semester respectfully request leave from 2026-04-06 to 2026-04-09 for 4 day(s) due to Family Event.  Brother Marriage I request your understanding and approval.\n\nI understand the importance of academic continuity and I will take full responsibility for the missed FSD, ML, and DS classes. The student will follow the revised study plan and make up missed FSD, ML, and DS classes on the next available active study days. I will remain reachable at 978456892 if any clarification is required during my absence.\n\nI will coordinate promptly regarding any classwork, notes, or instructions that I need to complete after I return.\n\nThank you for your time and consideration.\n\nYours sincerely,\nHarish"
+      }
+    },
+    "generatedDrafts": {
+      "Principal": {
+        "subject": "Leave application for 2026-04-06 to 2026-04-09",
+        "body": "Respected Sir/Madam,\n\nHarish from Computer Science, semester Current Semester respectfully request leave from 2026-04-06 to 2026-04-09 for 4 day(s) due to Family Event.  Brother Marriage I request your understanding and approval.\n\nI understand the importance of academic continuity and I will take full responsibility for the missed FSD, ML, and DS classes. The student will follow the revised study plan and make up missed FSD, ML, and DS classes on the next available active study days. I will remain reachable at 978456892 if any clarification is required during my absence.\n\nI kindly request you to consider my application and grant me leave for the above period.\n\nThank you for your time and consideration.\n\nYours sincerely,\nHarish"
+      },
+      "HOD": {
+        "subject": "Leave application for 2026-04-06 to 2026-04-09",
+        "body": "Respected HOD,\n\nHarish from Computer Science, semester Current Semester respectfully request leave from 2026-04-06 to 2026-04-09 for 4 day(s) due to Family Event.  Brother Marriage I request your understanding and approval.\n\nI understand the importance of academic continuity and I will take full responsibility for the missed FSD, ML, and DS classes. The student will follow the revised study plan and make up missed FSD, ML, and DS classes on the next available active study days. I will remain reachable at 978456892 if any clarification is required during my absence.\n\nI assure you that I will review the missed topics promptly and continue with the revised academic plan without delay.\n\nThank you for your time and consideration.\n\nYours sincerely,\nHarish"
+      },
+      "Teacher": {
+        "subject": "Request for leave approval from 2026-04-06 to 2026-04-09",
+        "body": "Respected Teacher,\n\nHarish from Computer Science, semester Current Semester respectfully request leave from 2026-04-06 to 2026-04-09 for 4 day(s) due to Family Event.  Brother Marriage I request your understanding and approval.\n\nI understand the importance of academic continuity and I will take full responsibility for the missed FSD, ML, and DS classes. The student will follow the revised study plan and make up missed FSD, ML, and DS classes on the next available active study days. I will remain reachable at 978456892 if any clarification is required during my absence.\n\nI will coordinate promptly regarding any classwork, notes, or instructions that I need to complete after I return.\n\nThank you for your time and consideration.\n\nYours sincerely,\nHarish"
+      }
+    },
+    "leaveImpact": {
+      "ok": true,
+      "data": {
+        "mode": "groq",
+        "model": "llama-3.1-8b-instant",
+        "missedClasses": [
+          {
+            "date": "2026-04-06",
+            "day": "Monday",
+            "classes": [
+              {
+                "subject": "FSD",
+                "topic": "Unit 3: Data Structures",
+                "impact": "Missed lecture on binary trees and hash tables"
+              },
+              {
+                "subject": "ML",
+                "topic": "Unit 2: Regression",
+                "impact": "Missed lecture on linear regression and polynomial regression"
+              },
+              {
+                "subject": "DS",
+                "topic": "Unit 1: Graphs",
+                "impact": "Missed lecture on graph traversal and graph algorithms"
+              }
+            ]
+          },
+          {
+            "date": "2026-04-07",
+            "day": "Tuesday",
+            "classes": [
+              {
+                "subject": "FSD",
+                "topic": "Unit 3: Data Structures",
+                "impact": "Missed lecture on tree traversal and heap data structures"
+              },
+              {
+                "subject": "ML",
+                "topic": "Unit 2: Regression",
+                "impact": "Missed lecture on logistic regression and decision trees"
+              },
+              {
+                "subject": "DS",
+                "topic": "Unit 1: Graphs",
+                "impact": "Missed lecture on graph algorithms and network flows"
+              }
+            ]
+          },
+          {
+            "date": "2026-04-08",
+            "day": "Wednesday",
+            "classes": [
+              {
+                "subject": "FSD",
+                "topic": "Unit 3: Data Structures",
+                "impact": "Missed lecture on dynamic programming and greedy algorithms"
+              },
+              {
+                "subject": "ML",
+                "topic": "Unit 2: Regression",
+                "impact": "Missed lecture on support vector machines and k-nearest neighbors"
+              },
+              {
+                "subject": "DS",
+                "topic": "Unit 1: Graphs",
+                "impact": "Missed lecture on graph theory and graph models"
+              }
+            ]
+          },
+          {
+            "date": "2026-04-09",
+            "day": "Thursday",
+            "classes": [
+              {
+                "subject": "FSD",
+                "topic": "Unit 3: Data Structures",
+                "impact": "Missed lecture on advanced data structures and algorithms"
+              },
+              {
+                "subject": "ML",
+                "topic": "Unit 2: Regression",
+                "impact": "Missed lecture on ensemble methods and model selection"
+              },
+              {
+                "subject": "DS",
+                "topic": "Unit 1: Graphs",
+                "impact": "Missed lecture on graph algorithms and optimization techniques"
+              }
+            ]
+          }
+        ],
+        "summary": "Harish missed 12 classes across 4 days due to a family event. He will need to catch up on Unit 3: Data Structures in FSD, Unit 2: Regression in ML, and Unit 1: Graphs in DS.",
+        "recoveryPriority": "High"
+      }
+    },
+    "draftPreferences": {
+      "tone": "formal",
+      "format": "email",
+      "userEdits": ""
+    },
+    "letter": "Dear Sir/Madam,\n\nI am writing to request leave from 2026-04-06T09:38:52.302Z to 2026-04-08T18:30:00.000Z due to Family Event.\n\nSincerely,\nHarish",
+    "status": "pending",
+    "submittedAt": "2026-04-06T09:39:48.819Z"
+  },
+  {
+    "id": "la17qez6z",
+    "studentId": "5125",
+    "studentName": "Harish",
+    "studentEmail": "harish0421mw@gmail.com",
+    "department": "Computer Science",
+    "semester": "Current Semester",
+    "reason": "marriage",
+    "supportingDetails": "brothers marriage at coimbatore",
+    "contactWhileAway": "9654521211",
+    "fromDate": "2026-04-06",
+    "toDate": "2026-04-09",
+    "startDate": "2026-04-06T09:50:34.341Z",
+    "endDate": "2026-04-08T18:30:00.000Z",
+    "numberOfDays": 4,
+    "days": 4,
+    "finalDrafts": {
+      "Principal": {
+        "subject": "Leave Application for 2026-04-06 to 2026-04-09",
+        "body": "Respected Principal,\n\nI am writing to respectfully request a leave of absence from 2026-04-06 to 2026-04-09, for a total of 4 days, due to my brother's marriage at Coimbatore. I may also extend this leave.\n\nI understand the importance of academic continuity and I will take full responsibility for the missed FSD, ML, and DS classes. I will follow a revised study plan and make up for the missed classes on the next available active study days. I will remain reachable at 9654521211 if any clarification is required during my absence.\n\nI kindly request you to consider my application and grant me leave for the above period.\n\nThank you for your time and consideration.\n\nYours sincerely,\nHarish (Student ID: 5125)"
+      },
+      "HOD": {
+        "subject": "Leave application for 2026-04-06 to 2026-04-09",
+        "body": "Respected HOD,\n\nHarish from Computer Science, semester Current Semester respectfully request leave from 2026-04-06 to 2026-04-09 for 4 day(s) due to marriage.  brothers marriage at coimbatore I would be grateful for your consideration of this request.\n\nI understand the importance of academic continuity and I will take full responsibility for the missed FSD, ML, and DS classes. The student will follow the revised study plan and make up missed FSD, ML, and DS classes on the next available active study days. I will remain reachable at 9654521211 if any clarification is required during my absence.\n\nI assure you that I will review the missed topics promptly and continue with the revised academic plan without delay.\n\nThank you for your time and consideration.\n\nYours sincerely,\nHarish"
+      },
+      "Teacher": {
+        "subject": "Request for leave approval from 2026-04-06 to 2026-04-09",
+        "body": "Respected Teacher,\n\nHarish from Computer Science, semester Current Semester respectfully request leave from 2026-04-06 to 2026-04-09 for 4 day(s) due to marriage.  brothers marriage at coimbatore I would be grateful for your consideration of this request.\n\nI understand the importance of academic continuity and I will take full responsibility for the missed FSD, ML, and DS classes. The student will follow the revised study plan and make up missed FSD, ML, and DS classes on the next available active study days. I will remain reachable at 9654521211 if any clarification is required during my absence.\n\nI will coordinate promptly regarding any classwork, notes, or instructions that I need to complete after I return.\n\nThank you for your time and consideration.\n\nYours sincerely,\nHarish"
+      }
+    },
+    "generatedDrafts": {
+      "Principal": {
+        "subject": "Leave Application for 2026-04-06 to 2026-04-09",
+        "body": "Respected Principal,\n\nI am writing to respectfully request a leave of absence from 2026-04-06 to 2026-04-09, for a total of 4 days, due to my brother's marriage at Coimbatore. I may also extend this leave.\n\nI understand the importance of academic continuity and I will take full responsibility for the missed FSD, ML, and DS classes. I will follow a revised study plan and make up for the missed classes on the next available active study days. I will remain reachable at 9654521211 if any clarification is required during my absence.\n\nI kindly request you to consider my application and grant me leave for the above period.\n\nThank you for your time and consideration.\n\nYours sincerely,\nHarish (Student ID: 5125)"
+      },
+      "HOD": {
+        "subject": "Leave application for 2026-04-06 to 2026-04-09",
+        "body": "Respected HOD,\n\nHarish from Computer Science, semester Current Semester respectfully request leave from 2026-04-06 to 2026-04-09 for 4 day(s) due to marriage.  brothers marriage at coimbatore I would be grateful for your consideration of this request.\n\nI understand the importance of academic continuity and I will take full responsibility for the missed FSD, ML, and DS classes. The student will follow the revised study plan and make up missed FSD, ML, and DS classes on the next available active study days. I will remain reachable at 9654521211 if any clarification is required during my absence.\n\nI assure you that I will review the missed topics promptly and continue with the revised academic plan without delay.\n\nThank you for your time and consideration.\n\nYours sincerely,\nHarish"
+      },
+      "Teacher": {
+        "subject": "Request for leave approval from 2026-04-06 to 2026-04-09",
+        "body": "Respected Teacher,\n\nHarish from Computer Science, semester Current Semester respectfully request leave from 2026-04-06 to 2026-04-09 for 4 day(s) due to marriage.  brothers marriage at coimbatore I would be grateful for your consideration of this request.\n\nI understand the importance of academic continuity and I will take full responsibility for the missed FSD, ML, and DS classes. The student will follow the revised study plan and make up missed FSD, ML, and DS classes on the next available active study days. I will remain reachable at 9654521211 if any clarification is required during my absence.\n\nI will coordinate promptly regarding any classwork, notes, or instructions that I need to complete after I return.\n\nThank you for your time and consideration.\n\nYours sincerely,\nHarish"
+      }
+    },
+    "leaveImpact": {
+      "ok": true,
+      "data": {
+        "mode": "groq",
+        "model": "llama-3.1-8b-instant",
+        "missedClasses": [
+          {
+            "date": "2026-04-06",
+            "day": "Monday",
+            "classes": [
+              {
+                "subject": "FSD",
+                "topic": "Data Structures and Algorithms",
+                "impact": "Understanding of sorting algorithms and big O notation"
+              },
+              {
+                "subject": "ML",
+                "topic": "Supervised Learning",
+                "impact": "Familiarity with regression and classification models"
+              },
+              {
+                "subject": "DS",
+                "topic": "Database Systems",
+                "impact": "Knowledge of database normalization and indexing"
+              }
+            ]
+          },
+          {
+            "date": "2026-04-07",
+            "day": "Tuesday",
+            "classes": [
+              {
+                "subject": "FSD",
+                "topic": "Object-Oriented Programming",
+                "impact": "Understanding of inheritance and polymorphism"
+              },
+              {
+                "subject": "ML",
+                "topic": "Unsupervised Learning",
+                "impact": "Familiarity with clustering and dimensionality reduction"
+              },
+              {
+                "subject": "DS",
+                "topic": "Data Modeling",
+                "impact": "Knowledge of entity-relationship diagrams and database design"
+              }
+            ]
+          },
+          {
+            "date": "2026-04-08",
+            "day": "Wednesday",
+            "classes": [
+              {
+                "subject": "FSD",
+                "topic": "Software Engineering",
+                "impact": "Understanding of design patterns and agile methodologies"
+              },
+              {
+                "subject": "ML",
+                "topic": "Model Evaluation",
+                "impact": "Familiarity with metrics and techniques for model assessment"
+              },
+              {
+                "subject": "DS",
+                "topic": "Query Optimization",
+                "impact": "Knowledge of query planning and execution"
+              }
+            ]
+          },
+          {
+            "date": "2026-04-09",
+            "day": "Thursday",
+            "classes": [
+              {
+                "subject": "FSD",
+                "topic": "Testing and Debugging",
+                "impact": "Understanding of testing frameworks and debugging techniques"
+              },
+              {
+                "subject": "ML",
+                "topic": "Deep Learning",
+                "impact": "Familiarity with convolutional and recurrent neural networks"
+              },
+              {
+                "subject": "DS",
+                "topic": "Data Warehousing",
+                "impact": "Knowledge of data warehousing concepts and ETL processes"
+              }
+            ]
+          }
+        ],
+        "summary": "The student will miss 12 classes across 4 days, impacting their understanding of data structures, machine learning, and database systems.",
+        "recoveryPriority": "High"
+      }
+    },
+    "draftPreferences": {
+      "tone": "formal",
+      "format": "email",
+      "userEdits": "I may also exetend the leave "
+    },
+    "letter": "Dear Sir/Madam,\n\nI am writing to request leave from 2026-04-06T09:50:34.341Z to 2026-04-08T18:30:00.000Z due to marriage.\n\nSincerely,\nHarish",
+    "status": "pending",
+    "submittedAt": "2026-04-06T09:52:45.755Z"
+  },
+  {
+    "id": "o4xflcrgc",
+    "studentId": "local-student",
+    "reason": "medical leave",
+    "fromDate": "2026-04-10",
+    "toDate": "2026-04-12",
+    "numberOfDays": 3,
+    "finalDrafts": {
+      "Principal": {
+        "subject": "Leave request",
+        "body": "Final edited principal draft."
+      }
+    },
+    "generatedDrafts": {
+      "Principal": {
+        "subject": "Leave request",
+        "body": "Generated principal draft."
+      }
+    },
+    "letter": "Dear Sir/Madam,\n\nI am writing to request leave from undefined to undefined due to medical leave.\n\nSincerely,\nundefined",
+    "status": "pending",
+    "submittedAt": "2026-04-06T15:51:50.290Z"
+  },
+  {
+    "id": "5251bf5xj",
+    "studentId": "1",
+    "reason": "Sick",
+    "letter": "Dear Sir/Madam,\n\nI am writing to request leave from undefined to undefined due to Sick.\n\nSincerely,\nundefined",
+    "finalDrafts": {},
+    "generatedDrafts": {},
+    "status": "pending",
+    "submittedAt": "2026-04-06T15:51:50.473Z"
+  },
+  {
+    "id": "094lj8z3a",
+    "studentId": "local-student",
+    "reason": "medical leave",
+    "fromDate": "2026-04-10",
+    "toDate": "2026-04-12",
+    "numberOfDays": 3,
+    "finalDrafts": {
+      "Principal": {
+        "subject": "Leave request",
+        "body": "Final edited principal draft."
+      }
+    },
+    "generatedDrafts": {
+      "Principal": {
+        "subject": "Leave request",
+        "body": "Generated principal draft."
+      }
+    },
+    "letter": "Dear Sir/Madam,\n\nI am writing to request leave from undefined to undefined due to medical leave.\n\nSincerely,\nundefined",
+    "status": "pending",
+    "submittedAt": "2026-04-06T16:16:27.663Z"
+  },
+  {
+    "id": "j3nzua107",
+    "studentId": "1",
+    "reason": "Sick",
+    "letter": "Dear Sir/Madam,\n\nI am writing to request leave from undefined to undefined due to Sick.\n\nSincerely,\nundefined",
+    "finalDrafts": {},
+    "generatedDrafts": {},
+    "status": "pending",
+    "submittedAt": "2026-04-06T16:16:27.758Z"
+  },
+  {
+    "id": "w06rwt6o0",
+    "studentId": "local-student",
+    "reason": "medical leave",
+    "fromDate": "2026-04-10",
+    "toDate": "2026-04-12",
+    "numberOfDays": 3,
+    "finalDrafts": {
+      "Principal": {
+        "subject": "Leave request",
+        "body": "Final edited principal draft."
+      }
+    },
+    "generatedDrafts": {
+      "Principal": {
+        "subject": "Leave request",
+        "body": "Generated principal draft."
+      }
+    },
+    "letter": "Dear Sir/Madam,\n\nI am writing to request leave from undefined to undefined due to medical leave.\n\nSincerely,\nundefined",
+    "status": "pending",
+    "submittedAt": "2026-04-06T16:55:35.066Z"
+  },
+  {
+    "id": "5xtw92vnf",
+    "studentId": "1",
+    "reason": "Sick",
+    "letter": "Dear Sir/Madam,\n\nI am writing to request leave from undefined to undefined due to Sick.\n\nSincerely,\nundefined",
+    "finalDrafts": {},
+    "generatedDrafts": {},
+    "status": "pending",
+    "submittedAt": "2026-04-06T16:55:35.159Z"
+  },
+  {
+    "id": "y0l4thic6",
+    "studentId": "local-student",
+    "reason": "medical leave",
+    "fromDate": "2026-04-10",
+    "toDate": "2026-04-12",
+    "numberOfDays": 3,
+    "finalDrafts": {
+      "Principal": {
+        "subject": "Leave request",
+        "body": "Final edited principal draft."
+      }
+    },
+    "generatedDrafts": {
+      "Principal": {
+        "subject": "Leave request",
+        "body": "Generated principal draft."
+      }
+    },
+    "letter": "Dear Sir/Madam,\n\nI am writing to request leave from undefined to undefined due to medical leave.\n\nSincerely,\nundefined",
+    "status": "pending",
+    "submittedAt": "2026-04-06T16:58:48.065Z"
+  },
+  {
+    "id": "9q3oesgqr",
+    "studentId": "1",
+    "reason": "Sick",
+    "letter": "Dear Sir/Madam,\n\nI am writing to request leave from undefined to undefined due to Sick.\n\nSincerely,\nundefined",
+    "finalDrafts": {},
+    "generatedDrafts": {},
+    "status": "pending",
+    "submittedAt": "2026-04-06T16:58:48.180Z"
+  },
+  {
+    "id": "9njcmcuzg",
+    "studentId": "local-student",
+    "reason": "medical leave",
+    "fromDate": "2026-04-10",
+    "toDate": "2026-04-12",
+    "numberOfDays": 3,
+    "finalDrafts": {
+      "Principal": {
+        "subject": "Leave request",
+        "body": "Final edited principal draft."
+      }
+    },
+    "generatedDrafts": {
+      "Principal": {
+        "subject": "Leave request",
+        "body": "Generated principal draft."
+      }
+    },
+    "letter": "Dear Sir/Madam,\n\nI am writing to request leave from undefined to undefined due to medical leave.\n\nSincerely,\nundefined",
+    "status": "pending",
+    "submittedAt": "2026-04-06T17:05:11.414Z"
+  },
+  {
+    "id": "q0oacu47q",
+    "studentId": "1",
+    "reason": "Sick",
+    "letter": "Dear Sir/Madam,\n\nI am writing to request leave from undefined to undefined due to Sick.\n\nSincerely,\nundefined",
+    "finalDrafts": {},
+    "generatedDrafts": {},
+    "status": "pending",
+    "submittedAt": "2026-04-06T17:05:11.563Z"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "studentId": "033",
+    "plan": {
+      "mode": "groq",
+      "model": "llama-3.1-8b-instant",
+      "weeklyFocus": [],
+      "dailyAdvice": [],
+      "riskFlags": []
+    }
+  },
+  {
+    "studentId": "5125",
+    "plan": {
+      "mode": "groq",
+      "model": "llama-3.1-8b-instant",
+      "weeklyFocus": [],
+      "dailyAdvice": [],
+      "riskFlags": []
+    }
+  },
+  {
+    "studentId": "1",
+    "plan": {
+      "mode": "groq",
+      "model": "llama-3.1-8b-instant",
+      "weeklyFocus": [],
+      "dailyAdvice": [],
+      "riskFlags": []
+    }
+  },
+  {
+    "studentId": "local-student",
+    "plan": {
+      "mode": "groq",
+      "model": "llama-3.1-8b-instant",
+      "weeklyFocus": [],
+      "dailyAdvice": [],
+      "riskFlags": []
+    }
+  }
+]
